@@ -1,5 +1,7 @@
 # Irrational values of Dirichlet series with periodic coefficients
 
+The maintained edition is in [dirichlet-series/periodic-dirichlet-values](https://github.com/twinheterodox/dirichlet-series/tree/main/periodic-dirichlet-values). [Read the paper](https://github.com/twinheterodox/dirichlet-series/blob/main/periodic-dirichlet-values/output/pdf/periodic-dirichlet-values.pdf) or open the collection for its source and verification files.
+
 twinheterodox · 18 November 2026
 
 For each nonzero rational-valued periodic function, the paper counts the even and odd exponents at which its Dirichlet series takes an irrational value. Up to a cutoff $s$, each count has a lower bound of order $\sqrt{s\log\log s/\log s}$, uniformly over all choices of coefficients of a fixed period $D$. If the parity of the exponent matches the symmetry of the coefficients, all nonzero values at distinct exponents are linearly independent over the algebraic numbers, and at most $D-1$ exponents give zero. [Read the paper (PDF)](output/pdf/periodic-dirichlet-values.pdf)
